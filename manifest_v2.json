@@ -5,12 +5,14 @@
     "name": "SuperMataFly透镜表盘",
     "description": "从清晨宿舍出发，走过上学路、教室和社团球场，再到晚自习后的熄灯梦境。《学生的一天》随手环时间自动切换像素场景。圆形透镜里藏着纸飞机、黑板星轨和发光篮球，SuperMataFly 灵蝶一路相伴。大号时间数字和冒号随场景换色，同时显示日期、星期和电量。",
     "preview": [
-      "media/preview-morning.png",
-      "media/preview-class.png",
-      "media/preview-night.png"
+      "media/01-0712-dorm.png",
+      "media/02-0745-commute.png",
+      "media/03-1215-classroom.png",
+      "media/05-2100-study.png",
+      "media/06-0059-lights-out.png"
     ],
     "icon": "media/task-mxf1nr8e1xdun.webp",
-    "cover": "media/task-mxhr7avo1imas.webp",
+    "cover": "media/task-mxio5jtw2vqtf.webp",
     "author": [
       {
         "name": "qzqqzq",
@@ -22,12 +24,12 @@
   "downloads": {
     "xmb10p": {
       "version": "1.0.0",
-      "file_name": "downloads/schoolday-band-10-pro.face",
+      "file_name": "downloads/Schoolday-10Pro-Campus-Labels.face",
       "versionCode": 65536
     },
     "xmb9p": {
       "version": "1.0.0",
-      "file_name": "downloads/schoolday-band-9-pro.face",
+      "file_name": "downloads/Schoolday-9Pro-Campus-Labels.face",
       "versionCode": 65536
     },
     "xmb11": {
@@ -47,9 +49,6 @@
     }
   },
   "ext": {
-    "enableAstroBoxCreatorFeatures": true,
-    "wallpaperGenerator": {
-      "configUrl": "https://raw.githubusercontent.com/Qzq-cell/astrobox-resource-979878197108/main/wallpaper/wallpaper.json"
-    }
+    "enableAstroBoxCreatorFeatures": true
   }
 }
